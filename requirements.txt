@@ -1,0 +1,2 @@
+# Program kalkulator menggunakan Python
+# Tidak membutuhkan library eksternal
